@@ -1,0 +1,3 @@
+('C1', 'new', 'eligible')
+('C2', None, 'unmatched')
+('C3', None, 'ambiguous')
