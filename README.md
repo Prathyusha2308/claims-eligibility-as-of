@@ -16,6 +16,10 @@ Coverage starts on the start date and ends immediately before the end date. A bl
 | C2 | Unmatched | No coverage matches the service date. |
 | C3 | Ambiguous | Two coverage records are active on the service date, so no plan is assigned. |
 
+![On February 1 the old plan ends, the new plan starts, and claim C1 matches the new plan.](docs/sample-coverage-timeline.png)
+
+Timeline uses the synthetic records from the SQLite demo. The open circle marks an excluded end date. The arrow marks open-ended coverage.
+
 ## Scope
 
 This local demo illustrates the transformation and its edge cases. Cloud deployment and orchestration are outside this demo.
